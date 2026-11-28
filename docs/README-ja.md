@@ -33,6 +33,7 @@
 |---------|-------------|
 | [カスタム FlowStore（英語）](patterns/custom-flowstore.md) | フローをメモリ以外に保存したい |
 | [FlowStore のスキーマ（英語）](patterns/flowstore-schema.md) | DB でフローを保存・復元し、同時更新を扱いたい |
+| [定義を遷移の検証器として使う](patterns/definition-as-validator-ja.md)（[English](patterns/definition-as-validator.md)） | 状態をアプリの DB 列に持ち、遷移を検証したい |
 | [I/O の分離（英語）](patterns/io-separation.md) | ネットワークや DB の呼び出しを遷移ロジックから切り離したい |
 | [長期間続くフロー](patterns/long-lived-flows-ja.md)（[English](patterns/long-lived-flows.md)） | 何日も続くフローや、実行中のインスタンスがある状態でフロー定義を変えたい |
 | [ノンブロッキング Sink（英語）](patterns/non-blocking-sink.md) | 遷移を遅くせずにログやイベントを送りたい |
