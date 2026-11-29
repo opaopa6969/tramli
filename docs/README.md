@@ -33,6 +33,7 @@ This page lists every document under `docs/` and who it is for. If you are new t
 |---------|----------------------|
 | [Custom FlowStore](patterns/custom-flowstore.md) | storing flow instances somewhere other than memory |
 | [FlowStore schema](patterns/flowstore-schema.md) | persisting, restoring, and concurrently updating flows in a database |
+| [Definition as a transition validator](patterns/definition-as-validator.md) ([日本語](patterns/definition-as-validator-ja.md)) | validating transitions while keeping the current state in an application DB column |
 | [I/O separation](patterns/io-separation.md) | keeping network and database calls out of transition logic |
 | [Long-lived flows](patterns/long-lived-flows.md) ([日本語](patterns/long-lived-flows-ja.md)) | flows that last days, and changing a flow definition while instances exist |
 | [Non-blocking sink](patterns/non-blocking-sink.md) | sending logs or events without slowing down transitions |
